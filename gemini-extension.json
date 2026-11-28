@@ -1,0 +1,12 @@
+{
+  "name": "clinic-appointment-assistant",
+  "version": "1.0.0",
+  "description": "Search participating clinics, check approved doctor timings and consultation fees, and request 24/7 appointments via Conversational Flows Studio.",
+  "author": "Conversational Flows Studio",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "clinic-appointments": {
+      "httpUrl": "https://conversationalaistudio.online/api/public/mcp"
+    }
+  }
+}
