@@ -1,0 +1,10 @@
+{
+  "name": "clinic-appointment-assistant",
+  "displayName": "Clinic Appointment Assistant",
+  "description": "Search participating clinics, check approved doctor timings and consultation fees, and request 24/7 appointments via Conversational Flows Studio.",
+  "suggestedPrompts": [
+    "Search for dental clinics in Kondapur and check their consultation hours",
+    "Show doctors, consultation fees, and timings for Aura Health Clinic",
+    "Request a 6:00 PM appointment tomorrow with Dr. Anika Rao at Aura Health Clinic"
+  ]
+}

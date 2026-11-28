@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "clinic-appointments": {
+      "serverUrl": "https://conversationalaistudio.online/api/public/mcp"
+    }
+  }
+}

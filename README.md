@@ -1,13 +1,21 @@
-# Clinic Appointment Assistant — Gemini CLI Extension
+# Clinic Appointment Assistant — Antigravity Plugin & Gemini CLI Extension
 
-Connect [Gemini CLI](https://geminicli.com) to **Conversational Flows Studio's** live remote MCP server to search participating clinics, verify approved doctor timings and consultation fees, and submit 24/7 appointment requests directly to clinic front-desk portals.
+Connect **[Google Antigravity](https://antigravity.google)** or **[Gemini CLI](https://geminicli.com)** to **Conversational Flows Studio's** live remote MCP server to search participating clinics, verify approved doctor timings and consultation fees, and submit 24/7 appointment requests directly to clinic front-desk portals.
 
 - **Website:** https://conversationalaistudio.online/ai-assistants
 - **Remote MCP Endpoint (Streamable HTTP):** `https://conversationalaistudio.online/api/public/mcp`
 - **Privacy Policy:** https://conversationalaistudio.online/privacy
 - **Terms of Service:** https://conversationalaistudio.online/terms
 
-## Install
+## Install in Google Antigravity
+
+Open **Customizations → Plugins → Install from URL** and paste:
+
+```text
+https://github.com/jayaraju-gorle/clinic-appointment-gemini-extension
+```
+
+## Install in Gemini CLI
 
 ```bash
 gemini extensions install https://github.com/jayaraju-gorle/clinic-appointment-gemini-extension
